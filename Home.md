@@ -7,7 +7,7 @@ laburinthos **wird** ein Labyrinth-Generator mit drei verschiedenen Algorithmen.
 
 
 
-## Ziele:
+## Ziele
 - grafische Benutzeroberfläche, die das Labyrinth darstellen soll und ein Menü zur Erstellung eines neuen Labyrinths enthält
 - Labyrinthe sollen konfigurierbar sein
   - Größe
@@ -16,7 +16,7 @@ laburinthos **wird** ein Labyrinth-Generator mit drei verschiedenen Algorithmen.
   - färbt auf dem Weg die Pixel ein
   - Steuerung mittels Pfeiltasten bzw. WASD
 
-### Optionale Ziele:
+### Optionale Ziele
 - Animierte Generierung (das aktuelle Labyrinth wird nach jedem Schritt ausgegeben)
 - blinder Spielmodus: Das Labyrinth bleibt so lange verborgen, bis der Spieler das jeweilige Feld betreten hat.
   - der Spieler sieht die Richtungen, in die er sich bewegen kann
