@@ -1,9 +1,9 @@
 Willkommen im ***laburinthos*** Wiki!
 
 laburinthos **wird** ein Labyrinth-Generator mit drei verschiedenen Algorithmen.
-- *Binary Tree* Algorithmus
-- *Randomized Kruskal's* Algorithmus
-- *Origin Shift*
+- [*Binary Tree* Algorithmus](https://github.com/Siimeloni/laburinthos/wiki/Binary-Tree)
+- [*Randomized Kruskal's* Algorithmus](https://github.com/Siimeloni/laburinthos/wiki/Randomized-Kruskal's-Algortithmus)
+- [*Origin Shift*](https://github.com/Siimeloni/laburinthos/wiki/Origin-Shift)
 
 
 
@@ -28,5 +28,5 @@ laburinthos **wird** ein Labyrinth-Generator mit drei verschiedenen Algorithmen.
 Weitere Einträge z.B. für MAUI werden nachträglich ergänzt.
 
 
-Idee nach: https://professor-l.github.io/mazes/ //
+Idee nach: https://professor-l.github.io/mazes/  
 Origin Shift Algorithmus: https://youtu.be/zbXKcDVV4G0?si=bKfg-ymqIdGpYTsU
