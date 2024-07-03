@@ -25,6 +25,17 @@ laburinthos **wird** ein Labyrinth-Generator mit drei verschiedenen Algorithmen.
 ## Erste Skizze der Klassen
 ![pUML Klassendiagramm](https://www.plantuml.com/plantuml/png/POwzJiKm38NtF4L66EuRC1IM3aW50I_W9gQrbDZ8SP7Apxj3IX2bTujEFf_pTSL0RSd9XGIb-Fi4Awf_Tzxx5oba95pVMLxnuj9zEXYBAGJpFtoFZ0ecxIGeWc6l52lSEc-8GTSdHMp10t2KJ6-OqgqkPORVzJkbYVXnfcThoI0Hot-TQwlzsvemOwZPW3JDe-Y6Vm__QLrzd4uxW-FFkSgHs3jro779wGi0)
 
+## Skizze UseCase
+
+![UseCase](https://github.com/Siimeloni/laburinthos/assets/166373298/7255e96e-f594-44d7-8924-cf9d706ced76)
+
+## Skizze Sequenzdiagram
+
+![sequenzdiagram drawio](https://github.com/Siimeloni/laburinthos/assets/166373298/7f85cbc1-0043-471f-8255-9a57ca8e8b14)
+
+
+***
+
 Weitere Einträge z.B. für MAUI werden nachträglich ergänzt.
 
 
